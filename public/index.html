@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portfolio & Placement Portal</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Portal home"><span class="brand-mark">SP</span><span>Student Placement</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#students">Students</a><a href="#jobs">Jobs</a><a href="#portfolio">Portfolio</a><a href="#register">Register</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Campus careers, organized</p>
+          <h1>Student Portfolio & Placement Portal</h1>
+          <p>A unified platform for students to showcase projects, recruiters to discover talent, and placement teams to track hiring activity with MongoDB-backed records.</p>
+          <div class="hero-actions"><a class="button primary" href="#register">Create Student Profile</a><a class="button secondary" href="#jobs">View Open Roles</a></div>
+        </div>
+        <div class="hero-media" aria-label="Students collaborating on career planning"></div>
+      </section>
+      <section class="stats-band" aria-label="Placement statistics">
+        <div><strong id="statStudents">0</strong><span>Student Profiles</span></div>
+        <div><strong id="statJobs">0</strong><span>Active Openings</span></div>
+        <div><strong id="statApplications">0</strong><span>Applications</span></div>
+        <div><strong id="statPlacementRate">0%</strong><span>Placement Rate</span></div>
+      </section>
+      <section class="section split" id="portfolio">
+        <div><p class="eyebrow">Portfolio first</p><h2>Show more than marks</h2><p>Highlight skills, projects, GitHub links, certifications, CGPA, placement status, and interview readiness in one recruiter-friendly profile.</p><div class="feature-list"><span>Project showcase</span><span>Skill tags</span><span>Placement status</span><span>Recruiter-ready summaries</span></div></div>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Students working together on laptops" />
+      </section>
+      <section class="section" id="students"><div class="section-heading"><div><p class="eyebrow">Talent pool</p><h2>Featured Students</h2></div><span class="status-pill" id="dbStatus">Checking database</span></div><div class="card-grid" id="studentGrid"></div></section>
+      <section class="section muted" id="jobs"><div class="section-heading"><div><p class="eyebrow">Recruiter desk</p><h2>Current Placement Drives</h2></div><button class="button compact" id="refreshJobs" type="button">Refresh</button></div><div class="job-list" id="jobList"></div></section>
+      <section class="section forms" id="register">
+        <form class="portal-form" id="studentForm"><p class="eyebrow">Student registration</p><h2>Create a Profile</h2><label>Full Name<input name="name" type="text" placeholder="Ananya Rao" required /></label><label>Branch<input name="branch" type="text" placeholder="Computer Science" required /></label><div class="form-row"><label>Year<input name="year" type="number" min="1" max="4" value="4" required /></label><label>CGPA<input name="cgpa" type="number" min="0" max="10" step="0.1" placeholder="8.7" required /></label></div><label>Skills<input name="skills" type="text" placeholder="Java, React, SQL" required /></label><label>Portfolio URL<input name="portfolioUrl" type="url" placeholder="https://yourportfolio.com" /></label><button class="button primary" type="submit">Save Student</button><p class="form-message" id="studentMessage"></p></form>
+        <form class="portal-form dark" id="jobForm"><p class="eyebrow">Placement cell</p><h2>Post a Job</h2><label>Company<input name="company" type="text" placeholder="Wipro" required /></label><label>Role<input name="role" type="text" placeholder="Frontend Engineer" required /></label><div class="form-row"><label>Location<input name="location" type="text" placeholder="Pune" required /></label><label>Package<input name="package" type="text" placeholder="8 LPA" required /></label></div><label>Eligibility<input name="eligibility" type="text" placeholder="CGPA 7.0+, no active backlogs" /></label><button class="button light" type="submit">Publish Role</button><p class="form-message" id="jobMessage"></p></form>
+      </section>
+    </main>
+    <footer class="site-footer"><span>Student Portfolio & Placement Portal</span><span>Built with Express, MongoDB, HTML, CSS, and JavaScript</span></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
