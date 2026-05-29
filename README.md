@@ -1,4 +1,4 @@
-# Student Portfolio & Placement Portal
+# Smart Student Portal
 
 A ready-to-host student portfolio and campus placement portal built with HTML, CSS, JavaScript, MongoDB, Express for local development, and Netlify Functions for deployment.
 
